@@ -35,3 +35,4 @@ Tables are pretty much simple and direct to the point (just to avoid using inner
 ## Developing and building
 
 Start development server `npm run dev` and `npm run build`
+ 
